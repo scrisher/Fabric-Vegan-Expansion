@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "veganexpansion",
+	"version": "${version}",
+	"name": "Vegan Expansion",
+	"description": "Adds some vegan alternatives for animal products",
+	"authors": [
+		"scrisher"
+	],
+	"contact": {
+		"homepage": "https://scrisher.net/",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/veganexpansion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.scrisher.veganexpansion.VeganExpansion"
+		],
+		"fabric-datagen": [
+			"net.scrisher.veganexpansion.VeganExpansionDataGenerator"
+		]
+	},
+	"mixins": [
+		"veganexpansion.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
