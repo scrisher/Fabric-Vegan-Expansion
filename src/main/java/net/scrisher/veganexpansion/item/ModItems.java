@@ -29,7 +29,6 @@ public class ModItems {
     public static final Item TOFU = registerItem("tofu", Item::new);
     public static final Item SMOKED_TOFU = registerItem("smoked_tofu", Item::new);
     public static final Item SEITAN = registerItem("seitan", Item::new);
-
     public static final Item APPLE_LEATHER = registerItem("apple_leather", Item::new);
     public static final Item CACTUS_LEATHER = registerItem("cactus_leather", Item::new);
     public static final Item SEAWEED_LEATHER = registerItem("seaweed_leather", Item::new);

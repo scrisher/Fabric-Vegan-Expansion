@@ -5,7 +5,14 @@
   "item.veganexpansion.soy_seeds": "Soy Seeds",
   "item.veganexpansion.soy": "Soy",
   "item.veganexpansion.soy_milk": "Soy Milk",
-  "item.veganexpansion.tofu": "Tofu",
   "item.veganexpansion.soy_oil": "Soy Oil",
-
+  "item.veganexpansion.cotton_seeds": "Cotton Seeds",
+  "item.veganexpansion.cotton": "Cotton",
+  "item.veganexpansion.tofu": "Tofu",
+  "item.veganexpansion.smoked_tofu": "Smoked Tofu",
+  "item.veganexpansion.seitan": "Seitan",
+  "item.veganexpansion.apple_leather": "Apple Leather",
+  "item.veganexpansion.cactus_leather": "Cactus Leather",
+  "item.veganexpansion.seaweed_leather": "Seaweed Leather",
+  "item.veganexpansion.mushroom_leather": "Mushroom Leather"
 }
