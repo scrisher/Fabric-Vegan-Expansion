@@ -14,5 +14,10 @@
   "item.veganexpansion.apple_leather": "Apple Leather",
   "item.veganexpansion.cactus_leather": "Cactus Leather",
   "item.veganexpansion.seaweed_leather": "Seaweed Leather",
-  "item.veganexpansion.mushroom_leather": "Mushroom Leather"
+  "item.veganexpansion.mushroom_leather": "Mushroom Leather",
+
+  "block.veganexpansion.vegan_block": "Vegan Block",
+
+  "creativemodetab.veganexpansion.vegan_items": "Vegan Expansion Items",
+  "creativemodetab.veganexpansion.vegan_blocks": "Vegan Expansion Blocks"
 }

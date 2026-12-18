@@ -1,4 +1,5 @@
 // 26.3	-999999999-01-01T00:00:00	Vegan Expansion/Model Definitions
+afca495b1dc494ee8a6bbf70a5436961565492c6 assets/veganexpansion/blockstates/vegan_block.json
 749f2dee85d05b169112ed2c89a428ba5d2637c9 assets/veganexpansion/items/apple_leather.json
 864618ba2a312e01c621b72d0a9c375d12494e7f assets/veganexpansion/items/cactus_leather.json
 bb74021ade7a3005c80cd39c415558b4c4cb1adc assets/veganexpansion/items/cotton.json
@@ -15,6 +16,8 @@ a868eb0908acc1170351bdec1b9a5ea6fc23cef6 assets/veganexpansion/items/soy.json
 94c3a766f8acee5e3f435d4fce3bb7c9f81b059b assets/veganexpansion/items/soy_oil.json
 9f6ef133f11575def43857bbe5b8956a44f36b7c assets/veganexpansion/items/soy_seeds.json
 5d86e7a085b10038237f2416077fc92deace8f57 assets/veganexpansion/items/tofu.json
+1cacc647d646aa528a049f5c654698ba6078a20b assets/veganexpansion/items/vegan_block.json
+4d752fd0d3407a7d0d23abad0c66391edca9ce61 assets/veganexpansion/models/block/vegan_block.json
 769990d614639f4d816c59e05f75c109eb951fae assets/veganexpansion/models/item/apple_leather.json
 e04b951495c308e6ded90c12f49a88de56da9ee2 assets/veganexpansion/models/item/cactus_leather.json
 b43bca9e3222ecd07e1a579309743e5f183e918d assets/veganexpansion/models/item/cotton.json
