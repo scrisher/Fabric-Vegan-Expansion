@@ -18,12 +18,6 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider registries) {
-        builder(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.VEGAN_BLOCK.properties().blockId());
-
-        builder(BlockTags.NEEDS_DIAMOND_TOOL)
-                .add(ModBlocks.VEGAN_BLOCK.properties().blockId());
-
         builder(BlockTags.CROPS)
                 .add(ModBlocks.COTTON_CROP_BLOCK.properties().blockId())
                 .add(ModBlocks.SOY_CROP_BLOCK.properties().blockId())

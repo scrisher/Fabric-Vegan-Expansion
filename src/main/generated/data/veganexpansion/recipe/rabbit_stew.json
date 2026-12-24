@@ -4,7 +4,8 @@
   "key": {
     "A": [
       "minecraft:brown_mushroom",
-      "minecraft:red_mushroom"
+      "minecraft:red_mushroom",
+      "minecraft:shelf_mushroom"
     ],
     "E": "minecraft:carrot",
     "G": "minecraft:baked_potato",

@@ -18,7 +18,7 @@ public class ModVillagerTrades {
     public static final ResourceKey<VillagerTrade> FARMER_1_OAT_EMERALD = createKey("farmer/1/oat/emerald");
 
     // Shepherd
-    public static final ResourceKey<VillagerTrade> SHEPHERD_1_COTTON_EMERALD = createKey("shepherd/1/cotton/emerald");
+//    public static final ResourceKey<VillagerTrade> SHEPHERD_1_COTTON_EMERALD = createKey("shepherd/1/cotton/emerald");
 
     // Butcher
     public static final ResourceKey<VillagerTrade> BUTCHER_1_TOFU_EMERALD = createKey("butcher/1/tofu/emerald");
@@ -44,13 +44,13 @@ public class ModVillagerTrades {
                 .build());
 
         // Shepherd
-        context.register(SHEPHERD_1_COTTON_EMERALD, VillagerTrade.builder(
-                        new TradeCost(ModItems.COTTON, 20),
-                        new ItemStackTemplate(Items.EMERALD),
-                        16,
-                        2,
-                        0.05F)
-                .build());
+//        context.register(SHEPHERD_1_COTTON_EMERALD, VillagerTrade.builder(
+//                        new TradeCost(ModItems.COTTON, 20),
+//                        new ItemStackTemplate(Items.EMERALD),
+//                        16,
+//                        2,
+//                        0.05F)
+//                .build());
 
         // Butcher
         context.register(BUTCHER_1_TOFU_EMERALD, VillagerTrade.builder(

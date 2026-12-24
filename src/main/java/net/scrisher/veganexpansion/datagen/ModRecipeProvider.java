@@ -9,15 +9,16 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.references.ItemIds;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.block.*;
-import net.minecraft.world.item.crafting.AbstractCookingRecipe;
-import net.minecraft.world.item.crafting.CookingBookCategory;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.material.Fluids;
 import net.scrisher.veganexpansion.item.ModItems;
 import org.lwjgl.system.windows.RECT;
 
@@ -77,7 +78,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 // Mushroom Leather
                 List<ItemLike> mushrooms = List.of(
                         Items.BROWN_MUSHROOM,
-                        Items.RED_MUSHROOM
+                        Items.RED_MUSHROOM,
+                        Items.SHELF_MUSHROOM
                 );
                 Ingredient leatherMushrooms = Ingredient.of(mushrooms.toArray(ItemLike[]::new));
                 var mushroomLeatherRecipe = shaped(RecipeCategory.MISC, ModItems.MUSHROOM_LEATHER, 1)
@@ -149,20 +151,53 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("oil")
                         .save(output);
 
+                //// BREAD
+                // Oat Bread
+                shaped(RecipeCategory.FOOD, Items.BREAD, 1)
+                        .pattern("OOO")
+                        .define('O', ModItems.OATS)
+                        .unlockedBy(getHasName(ModItems.OATS), has(ModItems.OATS))
+                        .group("bread")
+                        .save(output);
+//                List<ItemLike> grainList = List.of(
+//                        Items.WHEAT,
+//                        ModItems.OATS
+//                        );
+//                Ingredient grain = Ingredient.of(grainList.toArray(ItemLike[]::new));
+//                var customBreadRecipe = shaped(RecipeCategory.FOOD, Items.BREAD, 1)
+//                        .pattern("GGG")
+//                        .define('G', grain)
+//                        .unlockedBy(getHasName(Items.WHEAT), has(Items.WHEAT))
+//                        .unlockedBy(getHasName(ModItems.OATS), has(ModItems.OATS));
+//                for (ItemLike i : grainList) {
+//                    customBreadRecipe.unlockedBy("has_" + getHasName(i), has(i));
+//                }
+//                customBreadRecipe
+//                        .group("bread")
+//                        .save(output);
+
 
                 //// PLANT MILK
                 // Oat Milk
-                shapeless(RecipeCategory.MISC, ModItems.OAT_MILK, 1)
-                        .requires(ModItems.OATS)
-                        .requires(Items.WATER_BUCKET)
+                shaped(RecipeCategory.MISC, ModItems.OAT_MILK, 1)
+                        .pattern("OOO")
+                        .pattern("OBO")
+                        .pattern("OOO")
+                        .define('O', ModItems.OATS)
+                        .define('B', Items.BUCKET)
                         .unlockedBy(getHasName(ModItems.OATS), has(ModItems.OATS))
+                        .unlockedBy(getHasName(Items.BUCKET), has(Items.BUCKET))
                         .group("plant_milk")
                         .save(output);
                 // Soy Milk
-                shapeless(RecipeCategory.MISC, ModItems.SOY_MILK, 1)
-                        .requires(ModItems.SOY)
-                        .requires(Items.WATER_BUCKET)
+                shaped(RecipeCategory.MISC, ModItems.SOY_MILK, 1)
+                        .pattern("SSS")
+                        .pattern("SBS")
+                        .pattern("SSS")
+                        .define('S', ModItems.SOY)
+                        .define('B', Items.BUCKET)
                         .unlockedBy(getHasName(ModItems.SOY), has(ModItems.SOY))
+                        .unlockedBy(getHasName(Items.BUCKET), has(Items.BUCKET))
                         .group("plant_milk")
                         .save(output);
 

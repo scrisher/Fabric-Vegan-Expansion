@@ -4,7 +4,6 @@ import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceKey;
 import net.scrisher.veganexpansion.datagen.*;
 import net.scrisher.veganexpansion.datagen.villager.ModVillagerTradeTags;
 import net.scrisher.veganexpansion.datagen.villager.ModVillagerTrades;
@@ -21,6 +20,7 @@ public class VeganExpansionDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModRecipeProvider::new);
 		pack.addProvider(ModRegistryDataProvider::new);
 		pack.addProvider(ModVillagerTradeTags::new);
+		pack.addProvider(ModItemTagsProvider::new);
 	}
 
 	@Override

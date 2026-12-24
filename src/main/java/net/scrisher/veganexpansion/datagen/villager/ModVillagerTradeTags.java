@@ -23,8 +23,8 @@ public class ModVillagerTradeTags extends FabricTagsProvider<VillagerTrade> {
                 .add(TagEntry.element(ModVillagerTrades.FARMER_1_SOY_EMERALD.identifier()));
         getOrCreateRawBuilder(VillagerTradeTags.FARMER_LEVEL_1)
                 .add(TagEntry.element(ModVillagerTrades.FARMER_1_OAT_EMERALD.identifier()));
-        getOrCreateRawBuilder(VillagerTradeTags.SHEPHERD_LEVEL_1)
-                .add(TagEntry.element(ModVillagerTrades.SHEPHERD_1_COTTON_EMERALD.identifier()));
+//        getOrCreateRawBuilder(VillagerTradeTags.SHEPHERD_LEVEL_1)
+//                .add(TagEntry.element(ModVillagerTrades.SHEPHERD_1_COTTON_EMERALD.identifier()));
         getOrCreateRawBuilder(VillagerTradeTags.BUTCHER_LEVEL_1)
                 .add(TagEntry.element(ModVillagerTrades.BUTCHER_1_TOFU_EMERALD.identifier()));
         getOrCreateRawBuilder(VillagerTradeTags.BUTCHER_LEVEL_1)

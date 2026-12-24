@@ -28,8 +28,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
     @Override
     public void generate() {
-        dropSelf(ModBlocks.VEGAN_BLOCK);
-
+        // Crops
         this.add(ModBlocks.COTTON_CROP_BLOCK, this.createCropDrops(
                 ModBlocks.COTTON_CROP_BLOCK, ModItems.COTTON, ModItems.COTTON_SEEDS,
                 () -> new MatchBlock(

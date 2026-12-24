@@ -19,11 +19,6 @@ import net.scrisher.veganexpansion.block.custom.SoyCropBlock;
 import java.util.function.Function;
 
 public class ModBlocks {
-    // Test Block
-    public static final Block VEGAN_BLOCK = registerBlock("vegan_block",
-            properties -> new Block(properties.strength(12.0F)
-                    .requiresCorrectToolForDrops().sound(SoundType.BAMBOO)));
-
     // Crop Blocks
     public static final Block COTTON_CROP_BLOCK = registerBlockWithoutBlockItem("cotton_crop_block",
             properties -> new CottonCropBlock(properties

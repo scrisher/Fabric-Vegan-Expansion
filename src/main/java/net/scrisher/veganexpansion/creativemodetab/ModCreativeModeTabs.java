@@ -37,16 +37,6 @@ public class ModCreativeModeTabs {
 
             }).build());
 
-    public static final CreativeModeTab VEGAN_BLOCK_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
-    Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, "vegan_blocks"),
-    FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.VEGAN_BLOCK))
-            .title(Component.translatable("creativemodetab.veganexpansion.vegan_blocks"))
-            .displayItems((parameters, output) -> {
-                output.accept(ModBlocks.VEGAN_BLOCK);
-
-
-            }).build());
-
 
 
     public static void registerModCreativeModeTabs() {

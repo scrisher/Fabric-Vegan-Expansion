@@ -7,14 +7,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.food.VillagerFood;
 import net.minecraft.world.item.*;
-import net.minecraft.world.item.component.Consumable;
-import net.minecraft.world.item.component.UseRemainder;
-import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.scrisher.veganexpansion.VeganExpansion;
 import net.scrisher.veganexpansion.block.ModBlocks;
-import net.scrisher.veganexpansion.datagen.ModBlockLootTableProvider;
 import net.scrisher.veganexpansion.food.ModConsumables;
 import net.scrisher.veganexpansion.food.ModFoods;
 
@@ -26,11 +23,16 @@ import java.util.function.Function;
 public class ModItems {
     // Items
     public static final Item COTTON = registerItem("cotton",
-            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+            properties -> new Item(properties
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)));
     public static final Item OATS = registerItem("oats",
-            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+            properties -> new Item(properties
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)
+                    .component(DataComponents.VILLAGER_FOOD, new VillagerFood(1))));
     public static final Item SOY = registerItem("soy",
-            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+            properties -> new Item(properties
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)
+                    .component(DataComponents.VILLAGER_FOOD, new VillagerFood(1))));
 
     // Crops
     public static final Item COTTON_SEEDS = registerItem("cotton_seeds",
@@ -56,13 +58,16 @@ public class ModItems {
     // Food
     public static final Item TOFU = registerItem("tofu", properties -> new Item(properties
             .food(ModFoods.TOFU, ModConsumables.TOFU_CONSUMABLE)
-            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)
+            .component(DataComponents.VILLAGER_FOOD, new VillagerFood(4))));
     public static final Item SMOKED_TOFU = registerItem("smoked_tofu", properties -> new Item(properties
             .food(ModFoods.SMOKED_TOFU, ModConsumables.SMOKED_TOFU_CONSUMABLE)
-            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)
+            /*.component(DataComponents.VILLAGER_FOOD, new VillagerFood(4))*/));
     public static final Item SEITAN = registerItem("seitan", properties -> new Item(properties
             .food(ModFoods.SEITAN, ModConsumables.SEITAN_CONSUMABLE)
-            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)
+            .component(DataComponents.VILLAGER_FOOD, new VillagerFood(4))));
 
     // Drink
     public static final Item OAT_MILK = registerItem("oat_milk", properties -> new Item(properties

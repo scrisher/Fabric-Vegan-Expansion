@@ -19,7 +19,6 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
-        blockModelGenerators.createTrivialCube(ModBlocks.VEGAN_BLOCK);
         blockModelGenerators.createCropBlock(ModBlocks.COTTON_CROP_BLOCK, CottonCropBlock.AGE, 0, 1, 2, 3, 4, 5);
         blockModelGenerators.createCropBlock(ModBlocks.SOY_CROP_BLOCK, SoyCropBlock.AGE, 0, 1, 2, 3, 4, 5);
         blockModelGenerators.createCropBlock(ModBlocks.OAT_CROP_BLOCK, OatCropBlock.AGE, 0, 1, 2, 3, 4, 5);
@@ -40,6 +39,5 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.CACTUS_LEATHER, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.SEAWEED_LEATHER, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.MUSHROOM_LEATHER, ModelTemplates.FLAT_ITEM);
-
     }
 }
