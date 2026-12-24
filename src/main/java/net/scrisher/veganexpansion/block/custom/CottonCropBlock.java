@@ -6,6 +6,7 @@ import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.scrisher.veganexpansion.item.ModItems;
 
 public class CottonCropBlock extends CropBlock {
     public static final int MAX_AGE = 5;
@@ -15,10 +16,10 @@ public class CottonCropBlock extends CropBlock {
         super(properties);
     }
 
-    //@Override
-    //protected ItemLike getBaseSeedId() {
-    //    return
-    //}
+    @Override
+    protected ItemLike getBaseSeedId() {
+        return ModItems.COTTON_SEEDS;
+    }
 
     @Override
     protected IntegerProperty getAgeProperty() {

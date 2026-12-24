@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stew",
+  "key": {
+    "A": [
+      "minecraft:brown_mushroom",
+      "minecraft:red_mushroom"
+    ],
+    "E": "minecraft:carrot",
+    "G": "minecraft:baked_potato",
+    "N": "minecraft:bowl",
+    "V": [
+      "veganexpansion:seitan",
+      "veganexpansion:tofu",
+      "veganexpansion:smoked_tofu"
+    ]
+  },
+  "pattern": [
+    " V ",
+    "EGA",
+    " N "
+  ],
+  "result": {
+    "id": "minecraft:rabbit_stew"
+  }
+}

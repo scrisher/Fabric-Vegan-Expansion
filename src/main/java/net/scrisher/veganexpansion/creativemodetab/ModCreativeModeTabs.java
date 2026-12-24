@@ -14,7 +14,7 @@ import net.scrisher.veganexpansion.item.ModItems;
 public class ModCreativeModeTabs {
     public static final CreativeModeTab VEGAN_ITEM_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
     Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, "vegan_items"),
-    FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.OATS))
+    FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.TOFU))
             .title(Component.translatable("creativemodetab.veganexpansion.vegan_items"))
             .displayItems((parameters, output) -> {
                 output.accept(ModItems.APPLE_LEATHER);

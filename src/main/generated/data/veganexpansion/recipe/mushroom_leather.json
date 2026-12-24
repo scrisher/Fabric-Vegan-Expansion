@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "synthetic_leather",
+  "key": {
+    "R": [
+      "minecraft:brown_mushroom",
+      "minecraft:red_mushroom"
+    ]
+  },
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "veganexpansion:mushroom_leather"
+  }
+}

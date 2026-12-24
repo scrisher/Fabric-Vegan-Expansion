@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "cake",
+  "key": {
+    "A": "minecraft:wheat",
+    "E": "minecraft:sugar",
+    "G": "veganexpansion:soy_oil",
+    "V": [
+      "veganexpansion:oat_milk",
+      "veganexpansion:soy_milk"
+    ]
+  },
+  "pattern": [
+    "VVV",
+    "EGE",
+    "AAA"
+  ],
+  "result": {
+    "id": "minecraft:cake"
+  }
+}

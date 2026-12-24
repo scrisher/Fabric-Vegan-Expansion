@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "synthetic_leather",
+  "ingredients": [
+    "veganexpansion:cactus_leather",
+    "veganexpansion:seaweed_leather",
+    "veganexpansion:mushroom_leather",
+    "veganexpansion:apple_leather"
+  ],
+  "result": {
+    "id": "minecraft:leather"
+  }
+}

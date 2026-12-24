@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "plant_milk",
+  "ingredients": [
+    "veganexpansion:oats",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "veganexpansion:oat_milk"
+  }
+}

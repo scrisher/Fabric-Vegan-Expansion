@@ -2,13 +2,21 @@ package net.scrisher.veganexpansion.item;
 
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
+import net.minecraft.world.item.*;
+import net.minecraft.world.item.component.Consumable;
+import net.minecraft.world.item.component.UseRemainder;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.scrisher.veganexpansion.VeganExpansion;
+import net.scrisher.veganexpansion.block.ModBlocks;
+import net.scrisher.veganexpansion.datagen.ModBlockLootTableProvider;
+import net.scrisher.veganexpansion.food.ModConsumables;
+import net.scrisher.veganexpansion.food.ModFoods;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -16,23 +24,65 @@ import java.util.List;
 import java.util.function.Function;
 
 public class ModItems {
+    // Items
+    public static final Item COTTON = registerItem("cotton",
+            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+    public static final Item OATS = registerItem("oats",
+            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+    public static final Item SOY = registerItem("soy",
+            properties -> new Item(properties.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
 
-    public static final Item OAT_SEEDS = registerItem("oat_seeds", Item::new);
-    public static final Item OATS = registerItem("oats", Item::new);
-    public static final Item OAT_MILK = registerItem("oat_milk", Item::new);
-    public static final Item SOY_SEEDS = registerItem("soy_seeds", Item::new);
-    public static final Item SOY = registerItem("soy", Item::new);
-    public static final Item SOY_MILK = registerItem("soy_milk", Item::new);
-    public static final Item SOY_OIL = registerItem("soy_oil", Item::new);
-    public static final Item COTTON_SEEDS = registerItem("cotton_seeds", Item::new);
-    public static final Item COTTON = registerItem("cotton", Item::new);
-    public static final Item TOFU = registerItem("tofu", Item::new);
-    public static final Item SMOKED_TOFU = registerItem("smoked_tofu", Item::new);
-    public static final Item SEITAN = registerItem("seitan", Item::new);
+    // Crops
+    public static final Item COTTON_SEEDS = registerItem("cotton_seeds",
+            properties -> new BlockItem(ModBlocks.COTTON_CROP_BLOCK, properties
+                    .useItemDescriptionPrefix()
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+    public static final Item OAT_SEEDS = registerItem("oat_seeds",
+            properties -> new BlockItem(ModBlocks.OAT_CROP_BLOCK, properties
+                    .useItemDescriptionPrefix()
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+    public static final Item SOY_SEEDS = registerItem("soy_seeds",
+            properties -> new BlockItem(ModBlocks.SOY_CROP_BLOCK, properties
+                    .useItemDescriptionPrefix()
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW)));
+
+
+    // Leather
     public static final Item APPLE_LEATHER = registerItem("apple_leather", Item::new);
     public static final Item CACTUS_LEATHER = registerItem("cactus_leather", Item::new);
     public static final Item SEAWEED_LEATHER = registerItem("seaweed_leather", Item::new);
     public static final Item MUSHROOM_LEATHER = registerItem("mushroom_leather", Item::new);
+
+    // Food
+    public static final Item TOFU = registerItem("tofu", properties -> new Item(properties
+            .food(ModFoods.TOFU, ModConsumables.TOFU_CONSUMABLE)
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+    public static final Item SMOKED_TOFU = registerItem("smoked_tofu", properties -> new Item(properties
+            .food(ModFoods.SMOKED_TOFU, ModConsumables.SMOKED_TOFU_CONSUMABLE)
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+    public static final Item SEITAN = registerItem("seitan", properties -> new Item(properties
+            .food(ModFoods.SEITAN, ModConsumables.SEITAN_CONSUMABLE)
+            .compostable(ContextIntProviders.COMPOSTABLE_ALWAYS_ADD_ONE)));
+
+    // Drink
+    public static final Item OAT_MILK = registerItem("oat_milk", properties -> new Item(properties
+            .stacksTo(1)
+            .craftRemainder(Items.BUCKET)
+            .usingConvertsTo(Items.BUCKET)
+            .component(DataComponents.CONSUMABLE, ModConsumables.OAT_MILK_CONSUMABLE)));
+    public static final Item SOY_MILK = registerItem("soy_milk", properties -> new Item(properties
+            .stacksTo(1)
+            .craftRemainder(Items.BUCKET)
+            .usingConvertsTo(Items.BUCKET)
+            .component(DataComponents.CONSUMABLE, ModConsumables.SOY_MILK_CONSUMABLE)));
+    public static final Item SOY_OIL = registerItem("soy_oil", properties -> new HoneycombItem(properties
+            .food(ModFoods.SOY_OIL, ModConsumables.SOY_OIL_CONSUMABLE)
+            .stacksTo(16)
+            .craftRemainder(Items.GLASS_BOTTLE)
+            .usingConvertsTo(Items.GLASS_BOTTLE)
+            .component(DataComponents.CONSUMABLE, ModConsumables.SOY_OIL_CONSUMABLE)));
+
+
 
     public static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name),

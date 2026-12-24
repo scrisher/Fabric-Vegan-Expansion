@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "plant_milk",
+  "ingredients": [
+    "veganexpansion:soy",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "veganexpansion:soy_milk"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "plant_meat",
+  "key": {
+    "R": "minecraft:wheat"
+  },
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "veganexpansion:seitan"
+  }
+}

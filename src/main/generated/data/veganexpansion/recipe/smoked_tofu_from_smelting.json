@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "veganexpansion:tofu",
+  "result": {
+    "id": "veganexpansion:smoked_tofu"
+  }
+}

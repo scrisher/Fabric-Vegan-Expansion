@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "oil",
+  "ingredients": [
+    "veganexpansion:soy_seeds",
+    "veganexpansion:soy_seeds",
+    "veganexpansion:soy_seeds",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "veganexpansion:soy_oil"
+  }
+}

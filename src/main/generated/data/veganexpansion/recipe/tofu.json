@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "plant_meat",
+  "key": {
+    "R": "veganexpansion:soy"
+  },
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "result": {
+    "id": "veganexpansion:tofu"
+  }
+}

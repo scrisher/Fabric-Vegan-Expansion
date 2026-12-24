@@ -1,0 +1,5 @@
+// 26.3	-999999999-01-01T00:00:00	Vegan Expansion/Block Loot Tables
+3a1658ef37598b0112d84be015f82317d3b30c23 data/veganexpansion/loot_table/blocks/cotton_crop_block.json
+6feb0f0820e7f864fe7c5ddc15bf81f88d257cd8 data/veganexpansion/loot_table/blocks/oat_crop_block.json
+6249d1e76b6c66ee67bbf11231c6c59e610689d9 data/veganexpansion/loot_table/blocks/soy_crop_block.json
+257ff35e06dc525dd43bc60e2dc00b983041fc6e data/veganexpansion/loot_table/blocks/vegan_block.json

@@ -1,0 +1,65 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_apple_leather": {
+      "conditions": {
+        "items": [
+          {
+            "items": "veganexpansion:apple_leather"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_cactus_leather": {
+      "conditions": {
+        "items": [
+          {
+            "items": "veganexpansion:cactus_leather"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_mushroom_leather": {
+      "conditions": {
+        "items": [
+          {
+            "items": "veganexpansion:mushroom_leather"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_seaweed_leather": {
+      "conditions": {
+        "items": [
+          {
+            "items": "veganexpansion:seaweed_leather"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "veganexpansion:leather"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cactus_leather",
+      "has_seaweed_leather",
+      "has_mushroom_leather",
+      "has_apple_leather"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "veganexpansion:leather"
+    ]
+  }
+}

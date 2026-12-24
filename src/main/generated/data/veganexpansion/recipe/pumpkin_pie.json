@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cake",
+  "ingredients": [
+    "veganexpansion:soy_oil",
+    "minecraft:pumpkin",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "minecraft:pumpkin_pie"
+  }
+}
