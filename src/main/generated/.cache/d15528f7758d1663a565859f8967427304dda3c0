@@ -1,3 +1,4 @@
 // 26.3	-999999999-01-01T00:00:00	Vegan Expansion/Tags for minecraft:villager_trade
 d883178d8068a3a514f7aa875e4bead6f69fca16 data/minecraft/tags/villager_trade/butcher/level_1.json
 23197a6463243a0cbf585bb19a19d49dccf0be38 data/minecraft/tags/villager_trade/farmer/level_1.json
+bb4ba4fe8c4dc8c2a8bc4a67e29a52d32bcad5e7 data/minecraft/tags/villager_trade/wandering_trader/common.json
