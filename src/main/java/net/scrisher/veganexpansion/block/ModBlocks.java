@@ -1,5 +1,6 @@
 package net.scrisher.veganexpansion.block;
 
+
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -8,7 +9,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
 import net.scrisher.veganexpansion.VeganExpansion;
@@ -26,21 +27,21 @@ public class ModBlocks {
                     .randomTicks()
                     .instabreak()
                     .pushReaction(PushReaction.POPPED)
-                    .sound(SoundType.CROP)));
+                    .sound(BlockSoundSets.CROP)));
     public static final Block SOY_CROP_BLOCK = registerBlockWithoutBlockItem("soy_crop_block",
             properties -> new SoyCropBlock(properties
                     .noCollision()
                     .randomTicks()
                     .instabreak()
                     .pushReaction(PushReaction.POPPED)
-                    .sound(SoundType.CROP)));
+                    .sound(BlockSoundSets.CROP)));
     public static final Block OAT_CROP_BLOCK = registerBlockWithoutBlockItem("oat_crop_block",
             properties -> new OatCropBlock(properties
                     .noCollision()
                     .randomTicks()
                     .instabreak()
                     .pushReaction(PushReaction.POPPED)
-                    .sound(SoundType.CROP)));
+                    .sound(BlockSoundSets.CROP)));
 
 
 

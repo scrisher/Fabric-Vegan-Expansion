@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Vegan Expansion/Tags for minecraft:block
+// 26.4.1	-999999999-01-01T00:00:00	Vegan Expansion/Tags for minecraft:block
 c1d2b3436a9fbab596ec12ae9284a43476b2ec1c data/minecraft/tags/block/crops.json
 c1d2b3436a9fbab596ec12ae9284a43476b2ec1c data/minecraft/tags/block/maintains_farmland.json
 c1d2b3436a9fbab596ec12ae9284a43476b2ec1c data/minecraft/tags/block/washed_away_by_fluids.json
