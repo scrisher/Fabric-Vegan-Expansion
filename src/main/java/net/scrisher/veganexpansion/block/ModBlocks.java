@@ -45,22 +45,22 @@ public class ModBlocks {
 
 
 
-    private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
-        Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name))));
-        registerBlockItem(name, toRegister);
-        return Registry.register(BuiltInRegistries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name), toRegister);
-    }
+//    private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
+//        Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name))));
+//        registerBlockItem(name, toRegister);
+//        return Registry.register(BuiltInRegistries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name), toRegister);
+//    }
 
     private static Block registerBlockWithoutBlockItem(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name))));
         return Registry.register(BuiltInRegistries.BLOCK, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name), toRegister);
     }
 
-    private static void registerBlockItem(String name, Block block) {
-        Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name),
-                new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix()
-                        .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name)))));
-    }
+//    private static void registerBlockItem(String name, Block block) {
+//        Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name),
+//                new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix()
+//                        .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(VeganExpansion.MOD_ID, name)))));
+//    }
 
     public static void registerModBlocks() {
         VeganExpansion.LOGGER.info("Registering ModBlocks " + VeganExpansion.MOD_ID);
